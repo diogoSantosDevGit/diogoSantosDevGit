@@ -20,7 +20,7 @@ Create a shared space, assign tasks to each other, and keep everyone on track wi
 
 `React Native` · `Expo` · `Fastify` · `Prisma` · `PostgreSQL` · `Web Push`
 
-### 🧾 [Verdómetro](https://verdometro.vercel.app)
+### 🧾 [Verdómetro](https://verdometro.pt)
 **Net income calculator for freelancers in Portugal.**
 Work out what you actually take home on *recibos verdes*: IRS brackets for 2025–2027, Social Security, IRS Jovem, IFICI/NHR, and joint vs separate filing for couples. Every simulation lives in the URL, so it can be shared as a link.
 
