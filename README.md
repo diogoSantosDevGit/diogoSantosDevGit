@@ -1,6 +1,6 @@
-# Hi, I'm Diogo 👋
+# Hi, I'm Diogo
 
-Lead Software Developer and full-stack engineer based in Portugal. I lead development of the **Carlito App** at Yanovis GmbH, hospitality software used by 80+ luxury hotels. Outside work I build my own products, from idea to store listing.
+Lead Software Developer and full-stack engineer based in Portugal. I lead development of the **[Carlito App](https://www.hospitality-apps.com/en/virtual-reception)** at Yanovis GmbH, hospitality software used by 80+ luxury hotels. Outside work I build my own products, from idea to store listing.
 
 **🌐 Portfolio: [diogosantos.cv](https://diogosantos.cv)**
 
